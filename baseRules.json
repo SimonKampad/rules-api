@@ -1,0 +1,34 @@
+{
+  "soybean": {
+    "next": "wheat",
+    "desc": "Soybean fixes nitrogen which benefits wheat growth.",
+    "timeline": "Harvest Soybean → Oct | Sow Wheat → Nov",
+    "duration": "110-130 days",
+    "water": "Medium",
+    "benefit": "Nitrogen utilization",
+    "profit": "Moderate",
+    "alts": ["chickpea","mustard","millet"]
+  },
+
+  "rice": {
+    "next": "pulses",
+    "desc": "Pulses restore nitrogen and break pest cycle.",
+    "timeline": "Harvest Rice → Nov | Sow Pulses → Jan",
+    "duration": "70-90 days",
+    "water": "Low",
+    "benefit": "Restores fertility",
+    "profit": "Moderate",
+    "alts": ["wheat","mustard"]
+  },
+
+  "cotton": {
+    "next": "chickpea",
+    "desc": "Chickpea thrives on residual moisture after cotton.",
+    "timeline": "Harvest Cotton → Dec | Sow Chickpea → Jan",
+    "duration": "100-120 days",
+    "water": "Low",
+    "benefit": "Pest cycle break",
+    "profit": "High",
+    "alts": ["groundnut","sorghum"]
+  }
+}
